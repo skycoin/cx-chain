@@ -15,7 +15,7 @@ default memory sizes.
 ```
 # CX chain spec, see docs/Chain.md
 [chain] key value
-language_version 2611290004
+language_version 2612020001
 heap_initial 2097152
 heap_max 67108864
 stack_size 1048576
@@ -129,14 +129,14 @@ error `CX_RUNTIME_STEP_LIMIT` (13) and is refused with
 `RefusalCodeStepLimit`. The call gives no state, so the state stays as it
 was, and the next call runs on it.
 
-The default of 10000000 is about 245 times the longest step of the
-examples, a `genetic.cx` call of 40799 steps, and takes about 0.8 seconds
+The default of 10000000 is about 240 times the longest step of the
+examples, a `genetic.cx` call of 41223 steps, and takes about 0.8 seconds
 on the native old loop and 4 seconds on cx-chain.wasm under Node.
 
 | example | genesis | calls |
 |---|---|---|
 | counter | 0 | 2 2 2 2 |
-| genetic | 1239 | 40669 40756 40799 |
+| genetic | 1239 | 41043 41223 41107 |
 | slices | 71 | 2 2 82 |
 | contract | 22 | 1 1 29 |
 | bank | 36 | 49 87 32 59 254 33 33 |
