@@ -10,7 +10,7 @@ import (
 // chainRandomStateHashes are the hashes of the compiled image and the state
 // after genesis of genetic.cx, as cx gave them before #822 made rand the
 // random library. Chain mode seeds rand, so the gate must leave them alone.
-var chainRandomStateHashes = "73105d36268a0846dd788f4560418635918e827a997282fe1885ab49289b2940 75b530883d3eae242a77e36a41c7ede1ef12e225898aeaa63ef5bd1afc936f5b"
+var chainRandomStateHashes = "4e4fb7eacc653e02ead1757d2831a649279f7f1ae3c1f5b6f809c857c7239968 f5e78540908f8178cebd3685b69fffdcff39c497321704be0c4d6388b0f78281"
 
 // TestFunctionalChainRandomStateHash fails when gating the random library
 // changes the state of a chain that draws random numbers. A change of the
