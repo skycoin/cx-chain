@@ -1,0 +1,25 @@
+// The views example of the CX chains overview on skycoin.com, in the form
+// a chain runs: main sets the state once, and calls change it after.
+package viewsChain
+
+var views i32
+
+func GetViews() (currentViews i32) { global views
+	currentViews = views
+}
+
+func IncrementViews() { global views
+	views++
+}
+
+// ViewsPrint prints the views, as a call shows only what it prints.
+func ViewsPrint() {
+	printf("views %d\n", GetViews())
+}
+
+package main
+import "viewsChain"
+
+func main() { global viewsChain.views
+	viewsChain.views = 78
+}

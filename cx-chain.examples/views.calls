@@ -1,0 +1,4 @@
+# Calls of views.cx for cx-chain publish, see docs/Chain.md.
+viewsChain.ViewsPrint
+viewsChain.IncrementViews
+viewsChain.ViewsPrint
