@@ -51,19 +51,6 @@ func chainStateUvarintSkip(t *testing.T, state []byte, offset int, count int) in
 	return offset
 }
 
-// chainStateVarintSkip is chainStateUvarintSkip for signed varints.
-func chainStateVarintSkip(t *testing.T, state []byte, offset int, count int) int {
-	t.Helper()
-	for range count {
-		_, n := binary.Varint(state[offset:])
-		if n <= 0 {
-			t.Fatalf("varint at %d does not read", offset)
-		}
-		offset += n
-	}
-	return offset
-}
-
 // chainStateStringMainOffset returns the offset of the Gid of the name main
 // in the strings section, after the strings and the frozen flag.
 func chainStateStringMainOffset(t *testing.T, state []byte, body int) int {
