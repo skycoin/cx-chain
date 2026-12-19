@@ -140,6 +140,8 @@ on the native old loop and 4 seconds on cx-chain.wasm under Node.
 | slices | 71 | 2 2 82 |
 | contract | 22 | 1 1 29 |
 | bank | 36 | 49 87 32 59 254 33 33 |
+| views | 1 | 3 1 3 |
+| number | 1 | 1 1 1 |
 
 Steps are not priced. The fee of a call will be the coin hours Skycoin
 burns for each transaction once calls ride a fiber chain (D180).
@@ -175,7 +177,8 @@ spec of version 1. A function that takes another type cannot be called. A
 call that fails, a runtime error, a failed assert or the step limit, gives
 no state.
 
-The examples are in `cx-chain.examples`. `bank` is a directory of
+The examples are in `cx-chain.examples`, and README.md lists every chain
+example with how to run it. `bank` is a directory of
 three packages, whose calls in `bank.calls` go to each of them.
 
 ## Two nodes

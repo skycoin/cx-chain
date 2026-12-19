@@ -1,0 +1,4 @@
+# Calls of number.cx for cx-chain publish, see docs/Chain.md.
+number.NumPrint
+number.NumSet 11
+number.NumPrint

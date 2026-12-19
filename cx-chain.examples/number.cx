@@ -1,0 +1,21 @@
+// The number example of the CX chains overview on skycoin.com. The 2021
+// transaction code number.Num = 11 is the call number.NumSet 11 here, as a
+// chain changes its state only by calling a function already in it.
+package number
+
+var Num i32
+
+func NumSet(value i32) { global Num
+	Num = value
+}
+
+func NumPrint() { global Num
+	i32.print(Num)
+}
+
+package main
+import "number"
+
+func main() { global number.Num
+	number.Num = 10
+}

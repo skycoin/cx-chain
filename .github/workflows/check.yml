@@ -28,6 +28,7 @@ jobs:
       - run: make test
       - run: make test-386
       - run: make test-wasm
+      - run: make test-examples
 
   lint:
     runs-on: ubuntu-latest

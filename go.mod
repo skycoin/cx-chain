@@ -4,8 +4,8 @@ go 1.27.5
 
 require (
 	github.com/skycoin/skycoin v0.28.9-0.20261202205804-946a7d56e0a5
-	github.com/skycoin/skycoin-cx v0.9.0-alpha2.0.20261219192355-8f386e1d2518
-	github.com/skycoin/skycoin-cx/t0-cx-library-driver v0.0.0-20261219192355-8f386e1d2518
+	github.com/skycoin/skycoin-cx v0.9.0-alpha2.0.20261219200402-2780b126a134
+	github.com/skycoin/skycoin-cx/t0-cx-library-driver v0.0.0-20261219200402-2780b126a134
 )
 
 require (
