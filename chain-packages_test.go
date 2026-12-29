@@ -9,7 +9,7 @@ import (
 
 	"github.com/skycoin/skycoin/src/cipher"
 
-	"github.com/skycoin/skycoin-cx/t0-cx-library-driver/t0-cx-runtime-hostpath"
+	"github.com/skycoin/skycoin-cx/t0-cx-library-driver/t0-cx-core-hostpath"
 	"github.com/skycoin/skycoin-cx/t3-cx-core-ast"
 	"github.com/skycoin/skycoin-cx/t4-cx-compiler-astbuild"
 
@@ -66,7 +66,7 @@ func chainTestCompilePaths(t *testing.T, spec chain.Spec, paths []hostpath.Sourc
 	if err := chainSourcesCompile(names, sources); err != nil {
 		return err
 	}
-	astbuild.AST.CxIrState.CxIrStateMngGrowBoundary()
+	astbuild.AST.CxIrState.CxIrStateMngGrowBoundary(astbuild.AST.ProgramStderrWriterOf())
 	astbuild.AST.CxIrState.StringPool.StringPoolFreeze()
 	return nil
 }

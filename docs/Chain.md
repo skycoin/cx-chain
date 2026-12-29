@@ -15,7 +15,7 @@ default memory sizes.
 ```
 # CX chain spec, see docs/Chain.md
 [chain] key value
-language_version 2612190001
+language_version 2612280004
 heap_initial 2097152
 heap_max 67108864
 stack_size 1048576
