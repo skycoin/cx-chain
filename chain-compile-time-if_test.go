@@ -82,7 +82,7 @@ func compileTimeIfChainCompile(t *testing.T, source string) []string {
 			problems = append(problems, err.Error())
 		}
 	}
-	astbuild.AST.CxIrState.CxIrStateMngGrowBoundary()
+	astbuild.AST.CxIrState.CxIrStateMngGrowBoundary(astbuild.AST.ProgramStderrWriterOf())
 	astbuild.AST.CxIrState.StringPool.StringPoolFreeze()
 	return problems
 }
